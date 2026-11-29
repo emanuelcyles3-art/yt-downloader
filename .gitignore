@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller (build artifacts)
+build/
+dist/
+*.spec
+
+# Arquivos baixados
+Downloads/
+*.mp4
+*.mp3
+*.m4a
+*.webm
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE / editores
+.vscode/
+.idea/
+*.swp
