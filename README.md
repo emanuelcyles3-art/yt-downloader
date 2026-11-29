@@ -28,20 +28,20 @@ Abra o terminal (PowerShell) dentro da pasta `youtube-downloader` e execute:
 pip install -r requirements.txt
 ```
 
-### 2. ffmpeg ✅ (já instalado e configurado)
+### 2. Instalar o ffmpeg (necessário para 1080p, MP3 e M4A)
 
-O **ffmpeg 9.1** já foi baixado e configurado automaticamente neste computador:
-
-- Instalado em: `%LOCALAPPDATA%\ffmpeg\ffmpeg-9.1-essentials_build\bin`
-- Adicionado ao PATH do seu usuário
-
-> O app também detecta o ffmpeg automaticamente, então funciona mesmo em terminais que ainda não pegaram a mudança do PATH. **Não é preciso fazer nada.**
-
-Para verificar (em um terminal novo):
+1. Baixe o ffmpeg: https://www.gyan.dev/ffmpeg/builds/ → `ffmpeg-release-essentials.zip`
+2. Extraia para um local fixo (ex.: `%LOCALAPPDATA%\ffmpeg`)
+3. Adicione a pasta `bin` ao PATH do Windows:
+   - `Win + R` → `sysdm.cpl` → **Avançado** → **Variáveis de Ambiente**
+   - Em **Variáveis do usuário**, edite `Path` → **Novo** → adicione o caminho da pasta `bin`
+4. Abra um terminal novo e confirme:
 
 ```powershell
 ffmpeg -version
 ```
+
+> 💡 O app procura automaticamente por um ffmpeg instalado em `%LOCALAPPDATA%\ffmpeg`, então funciona mesmo se o terminal ainda não tiver pegado a mudança do PATH. Resoluções até 720p funcionam sem o ffmpeg.
 
 ### 3. Rodar o app
 
